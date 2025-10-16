@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="40089564-3c7f-4158-b533-2a60af089a1c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2SuQECxdtVqZHK69avOPBUGLbrt" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Countdown.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "true",
+    "JUnit.All in countdown.executor": "Run",
+    "JUnit.TestNumberGame.testClosestSolutionWhenNoExact.executor": "Run",
+    "JUnit.TestNumberGame.testExactSolutionFound.executor": "Run",
+    "JUnit.TestNumberGame.testNoSolveGetBestDifference.executor": "Run",
+    "JUnit.TestNumberGame.testNoSolveGetBestSolution.executor": "Run",
+    "JUnit.TestNumberGame.testSmallSetSolution.executor": "Run",
+    "Maven.Countdown Maven.executor": "Run",
+    "Maven.compile.executor": "Run",
+    "Maven.countdown-personal-project [deploy].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/geent/IdeaProjects/countdown",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\geent\IdeaProjects\countdown\src\java\countdown" />
+      <recent name="C:\Users\geent\IdeaProjects\countdown\test\java" />
+      <recent name="C:\Users\geent\IdeaProjects\countdown\src\java" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.All in countdown">
+    <configuration name="Countdown" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="countdown.Main" />
+      <module name="countdown" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in countdown" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="countdown" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNumberGame.testClosestSolutionWhenNoExact" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="countdown" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="countdown.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="countdown.tests" />
+      <option name="MAIN_CLASS_NAME" value="countdown.tests.TestNumberGame" />
+      <option name="METHOD_NAME" value="testClosestSolutionWhenNoExact" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNumberGame.testExactSolutionFound" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="countdown" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="countdown.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="countdown.tests" />
+      <option name="MAIN_CLASS_NAME" value="countdown.tests.TestNumberGame" />
+      <option name="METHOD_NAME" value="testExactSolutionFound" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNumberGame.testNoSolveGetBestDifference" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="countdown" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="countdown.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="countdown.tests" />
+      <option name="MAIN_CLASS_NAME" value="countdown.tests.TestNumberGame" />
+      <option name="METHOD_NAME" value="testNoSolveGetBestDifference" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNumberGame.testNoSolveGetBestSolution" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="countdown" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="countdown.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="countdown.tests" />
+      <option name="MAIN_CLASS_NAME" value="countdown.tests.TestNumberGame" />
+      <option name="METHOD_NAME" value="testNoSolveGetBestSolution" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.Countdown" />
+      <item itemvalue="JUnit.All in countdown" />
+      <item itemvalue="JUnit.TestNumberGame.testClosestSolutionWhenNoExact" />
+      <item itemvalue="JUnit.TestNumberGame.testExactSolutionFound" />
+      <item itemvalue="JUnit.TestNumberGame.testNoSolveGetBestDifference" />
+      <item itemvalue="JUnit.TestNumberGame.testNoSolveGetBestSolution" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in countdown" />
+        <item itemvalue="JUnit.TestNumberGame.testNoSolveGetBestDifference" />
+        <item itemvalue="JUnit.TestNumberGame.testNoSolveGetBestSolution" />
+        <item itemvalue="JUnit.TestNumberGame.testClosestSolutionWhenNoExact" />
+        <item itemvalue="JUnit.TestNumberGame.testExactSolutionFound" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="40089564-3c7f-4158-b533-2a60af089a1c" name="Changes" comment="" />
+      <created>1689993873583</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1689993873583</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/countdown$All_in_countdown.ic" NAME="All in countdown Coverage Results" MODIFIED="1760421466651" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
